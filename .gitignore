@@ -1,0 +1,29 @@
+﻿# Raw packet captures — never commit
+*.pcap
+*.pcapng
+*.PCAP
+*.PCAPNG
+captures/*
+!captures/README.md
+
+# Screenshots must be reviewed before publication
+screenshots/*
+!screenshots/README.md
+
+# Temporary and log files
+*.tmp
+*.bak
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
